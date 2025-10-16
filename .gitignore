@@ -1,0 +1,22 @@
+# IDEA
+.idea/
+*.iml
+*.iws
+
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# Data
+data
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# OS
+*.swp
+*.swogit
